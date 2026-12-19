@@ -1,0 +1,12 @@
+{
+  "name": "conversify-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev:backend & npm run dev:frontend",
+    "dev:backend": "lsof -iTCP:5001 -sTCP:LISTEN >/dev/null && echo 'Backend already running on :5001' || (cd backend && npm run dev)",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "start:backend": "cd backend && npm run start"
+  }
+}
